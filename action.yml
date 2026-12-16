@@ -88,12 +88,6 @@ outputs:
     description: "With OIDC, when the issued Grimoire access token expires (ISO 8601)."
   access-token:
     description: "With OIDC and output-token true, the short-lived Grimoire access token."
-  auth-method:
-    description: "How the action authenticated: api-key or oidc."
-  token-expires-at:
-    description: "With OIDC, when the issued Grimoire access token expires (ISO 8601)."
-  access-token:
-    description: "With OIDC and output-token true, the short-lived Grimoire access token."
   loaded:
     description: "Number of values loaded (secrets + configuration entries)."
   variables:
