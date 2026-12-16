@@ -56,12 +56,6 @@ inputs:
     required: false
     default: "true"
   set-outputs:
-  auth-method:
-    description: "How the action authenticated: api-key or oidc."
-  token-expires-at:
-    description: "With OIDC, when the issued Grimoire access token expires (ISO 8601)."
-  access-token:
-    description: "With OIDC and output-token true, the short-lived Grimoire access token."
     description: "Also set one step output per value, named like the variable."
     required: false
     default: "true"
@@ -88,6 +82,12 @@ inputs:
     required: false
     default: "2"
 outputs:
+  auth-method:
+    description: "How the action authenticated: api-key or oidc."
+  token-expires-at:
+    description: "With OIDC, when the issued Grimoire access token expires (ISO 8601)."
+  access-token:
+    description: "With OIDC and output-token true, the short-lived Grimoire access token."
   auth-method:
     description: "How the action authenticated: api-key or oidc."
   token-expires-at:
